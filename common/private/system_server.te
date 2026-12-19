@@ -10,3 +10,6 @@ add_service(system_server, app_lock_service);
 
 # Stage the Play Integrity props that bionic serves to DroidGuard
 set_prop(system_server, pif_prop)
+
+# Allow system_server to read halcyon_ui_prop
+get_prop(system_server, halcyon_ui_prop)
